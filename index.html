@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Clock</title>
+</head>
+<body>
+  
+        <img id="image" src="bun_1.png">
+        
+	<script>
+		// var seconds = document.getElementById("#seconds");
+        const imgElement = document.getElementById("image");
+
+    function update(){
+        var time= new Date();
+        var seconds= time.getSeconds();
+        var img= imgElement
+
+        if (seconds <10){
+        img.src= "bun_1.png";
+
+        }
+        else if (seconds <20){
+        img.src= "bun_2.png";
+
+        }
+        else if (seconds <30){
+        img.src= "bun_3.png";
+
+        }
+        else if (seconds <40){
+        img.src= "bun_4.png";
+
+        }
+        else if (seconds <50){
+        img.src= "bun_5.png";
+
+        }
+        else if (seconds <60){
+        img.src= "vacuum.png";
+
+        }
+    }
+
+    update();
+    setInterval(update,1000);
+
+    </script>
+</body>
+</html>
